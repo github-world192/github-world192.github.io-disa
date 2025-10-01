@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>花蓮救災 App</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Noto Sans TC', sans-serif;
+      background-color: #f8fafc;
+      color: #1f2937;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2563eb, #1e40af);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .cta-btn {
+      background: #facc15;
+      color: #1e293b;
+      padding: 12px 24px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .cta-btn:hover {
+      background: #eab308;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .feature-card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+
+    .feature-card h3 {
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+
+    .download {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .download a {
+      margin: 0 10px;
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .download a:hover {
+      background: #1d4ed8;
+    }
+
+    footer {
+      background: #1f2937;
+      color: #d1d5db;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>花蓮救災 App</h1>
+    <p>即時掌握災害資訊，守護你與家人的安全</p>
+    <a href="#download" class="cta-btn">立即下載</a>
+  </header>
+
+  <section>
+    <h2>核心功能</h2>
+    <div class="features">
+      <div class="feature-card">
+        <h3>📢 即時警報</h3>
+        <p>提供地震、颱風等災害即時推播，第一時間掌握最新狀況。</p>
+      </div>
+      <div class="feature-card">
+        <h3>📍 避難所地圖</h3>
+        <p>整合官方避難所資訊，快速找到最近的安全地點。</p>
+      </div>
+      <div class="feature-card">
+        <h3>📦 物資狀況</h3>
+        <p>即時更新各避難所物資供應情況，避免資源不足。</p>
+      </div>
+      <div class="feature-card">
+        <h3>🤝 志工與支援</h3>
+        <p>志工登記、物資捐助、救援聯繫，一站式平台。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="download">
+    <h2>立即下載</h2>
+    <a href="#">📱 App Store</a>
+    <a href="#">🤖 Google Play</a>
+  </section>
+
+  <footer>
+    <p>© 2025 花蓮救災協作平台 | 與地方政府 & NGO 合作</p>
+  </footer>
+</body>
+</html>
